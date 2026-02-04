@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nukak: La Gente del Bosque</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer>
+        // Simple script to trigger scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                const elementVisible = 150;
+
+                reveals.forEach((reveal) => {
+                    const elementTop = reveal.getBoundingClientRect().top;
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveal.classList.add('active');
+                    }
+                });
+            };
+
+            window.addEventListener('scroll', revealOnScroll);
+            revealOnScroll(); // Trigger once on load
+        });
+    </script>
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="hero-content animate-fade-in">
+            <h1>Nukak</h1>
+            <p class="delay-1">La Gente que Camina</p>
+            <p class="delay-2" style="font-size: 1rem; margin-top: 10px; opacity: 0.8;">Guardianes de la selva entre el
+                Guaviare y el Inírida</p>
+        </div>
+    </header>
+
+    <section id="intro">
+        <div class="reveal">
+            <h2 class="section-title">¿Quiénes Son?</h2>
+            <p>
+                Los Nukak son uno de los últimos pueblos nómadas cazadores-recolectores de la Amazonía colombiana.
+                Se llaman a sí mismos "Nukak", que significa "Gente", y su vida está intrínsecamente ligada a la selva.
+                Más allá de las dificultades modernas, su cultura es un testimonio milenario de sabiduría y respeto por
+                la naturaleza.
+            </p>
+        </div>
+        <div class="grid-container reveal">
+            <div class="card">
+                <img src="https://loremflickr.com/400/300/forest,walk" alt="Nómadas en la selva">
+                <div class="card-content">
+                    <h3>Nómadas</h3>
+                    <p>Se desplazan constantemente por la selva en pequeños grupos familiares, siguiendo los ciclos de
+                        las
+                        plantas y los animales.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://loremflickr.com/400/300/indigenous,people" alt="Comunidad">
+                <div class="card-content">
+                    <h3>Lengua</h3>
+                    <p>Hablan una lengua de la familia Makú-Puinave, un sonido único que guarda los secretos de su
+                        conocimiento ancestral.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="culture">
+        <div class="reveal">
+            <h2 class="section-title">Cultura y Tradición</h2>
+            <p>Su cultura material es ligera y efímera, diseñada para el movimiento. No acumulan posesiones, acumulan
+                conocimiento.</p>
+        </div>
+        <div class="grid-container reveal">
+            <div class="card">
+                <img src="https://loremflickr.com/400/300/hammock,palm" alt="Tejiendo hamaca">
+                <div class="card-content">
+                    <h3>Las Hamacas</h3>
+                    <p>Tejidas con fibra de palma de cumare, son el centro de su descanso y vida social en los
+                        campamentos
+                        temporales.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://loremflickr.com/400/300/jungle,plant" alt="Cerbatana en la selva">
+                <div class="card-content">
+                    <h3>La Cerbatana</h3>
+                    <p>Herramienta de precisión para la caza, hecha de tallos de palma y usada con dardos envenenados
+                        con
+                        'curare' vegetal.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://loremflickr.com/400/300/red,fruit" alt="Achiote">
+                <div class="card-content">
+                    <h3>Pintura Corporal</h3>
+                    <p>El achiote rojo se usa no solo como adorno, sino como protección espiritual y conexión con sus
+                        ancestros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="territory">
+        <div class="reveal">
+            <h2 class="section-title">El Territorio Ancestral</h2>
+            <p>
+                El corazón del mundo Nukak late entre los ríos <strong>Guaviare</strong> e <strong>Inírida</strong>, en
+                el departamento del Guaviare.
+                No es un punto fijo en el mapa, sino una red viva de caminos invisibles que recorren la selva húmeda
+                tropical.
+            </p>
+
+            <div class="map-container">
+                <div class="map-wrapper">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Colombia_Guaviare_location_map.svg/1024px-Colombia_Guaviare_location_map.svg.png"
+                        alt="Ubicación del Guaviare en Colombia" class="map-image">
+                    <p class="caption">Ubicación del Departamento del Guaviare, hogar ancestral de los Nukak.</p>
+                </div>
+                <div class="map-info">
+                    <h3>Movilidad Estacional</h3>
+                    <p>
+                        Los Nukak no vagan sin rumbo. Su movimiento es una coreografía precisa dictada por la selva.
+                    </p>
+                    <ul class="routes-list">
+                        <li>
+                            <strong>Estación Seca:</strong> Se mueven cerca de los grandes ríos y cuerpos de agua
+                            permanentes para la pesca y recolección de moluscos.
+                        </li>
+                        <li>
+                            <strong>Estación de Lluvias:</strong> Se adentran en el corazón del bosque (tierra adentro)
+                            para la caza de primates y recolección de frutos silvestres como el <em>seje</em> y la
+                            <em>pupuña</em>.
+                        </li>
+                    </ul>
+                    <p style="margin-top: 1rem;">
+                        Las "bandas locales" (grupos de 10 a 30 personas) recorren extensos territorios, estableciendo
+                        campamentos temporales que abandonan después de unos días para permitir que la selva se
+                        regenere.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cosmology-box">
+                <h3>Capas del Universo</h3>
+                <p>Para los Nukak, el territorio físico es solo uno de los tres planos de existencia:</p>
+                <ul class="layers-list">
+                    <li>
+                        <span class="layer-name">Hean (El Cielo)</span>
+                        <span class="layer-desc">Donde habitan los ancestros y los espíritus que cantan.</span>
+                    </li>
+                    <li>
+                        <span class="layer-name">Jée (La Tierra)</span>
+                        <span class="layer-desc">El mundo presente, el bosque que caminan y cuidan.</span>
+                    </li>
+                    <li>
+                        <span class="layer-name">Bak (El Mundo de Abajo)</span>
+                        <span class="layer-desc">Lugar de origen de algunos animales y seres espirituales.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Respetando la memoria y la vida del pueblo Nukak.</p>
+        <p style="font-size: 0.8rem; margin-top: 0.5rem;">&copy; 2024 Proyecto de Diseño Cultural</p>
+    </footer>
+
+</body>
+
+</html>
